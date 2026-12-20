@@ -1,0 +1,7 @@
+import * as THREE from "three";
+export const langit = (warna: [number, string][]) => { const k = document.createElement("canvas"); k.width = 4; k.height = 512; const c = k.getContext("2d")!, g = c.createLinearGradient(0, 0, 0, 512); warna.forEach(([a, w]) => g.addColorStop(a, w)); c.fillStyle = g; c.fillRect(0, 0, 4, 512); const t = new THREE.CanvasTexture(k); t.colorSpace = THREE.SRGBColorSpace; return t; };
+export const cahaya = (s: THREE.Scene, o: { atas?: string; bawah?: string; redup?: number; warna?: string; kuat?: number; dari?: [number, number, number]; luas?: number } = {}) => {
+  s.add(new THREE.HemisphereLight(o.atas ?? "#e4efff", o.bawah ?? "#8f7fb5", o.redup ?? 1.25));
+  const m = new THREE.DirectionalLight(o.warna ?? "#fff0d2", o.kuat ?? 2.5), l = o.luas ?? 6; m.position.set(...(o.dari ?? [-5, 9, 7])); m.castShadow = true; m.shadow.mapSize.set(2048, 2048); m.shadow.bias = -0.0006; m.shadow.normalBias = 0.02; Object.assign(m.shadow.camera, { left: -l, right: l, top: l, bottom: -l, near: 1, far: 34 }); s.add(m);
+};
+export const papanTulis = (w: number, h: number, gambar: (c: CanvasRenderingContext2D) => void, px = 300) => { const k = document.createElement("canvas"); k.width = w * px; k.height = h * px; const c = k.getContext("2d")!; c.scale(px, px); gambar(c); const t = new THREE.CanvasTexture(k); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 4; const m = new THREE.Mesh(new THREE.PlaneGeometry(w, h), new THREE.MeshBasicMaterial({ map: t })); return m; };
