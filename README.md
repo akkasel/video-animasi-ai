@@ -15,7 +15,7 @@ Contoh di repo ini: **Perang Ketel (1784)**, perang yang korban paling terkenaln
 3. Salin alamat halaman GitHub ini dari address bar, lalu tulis di chat:
 
 ```
-Ikuti panduan di <alamat halaman GitHub ini>, lalu bikinin video tentang Perang Babi tahun 1859
+Ikuti panduan di https://github.com/akkasel/video-animasi-ai, lalu bikinin video tentang Perang Babi tahun 1859
 ```
 
 4. Jawab beberapa pertanyaan Claude, setujui naskah dan rencana gambar, tonton draf, lalu terima video finalnya.
