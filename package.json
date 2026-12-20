@@ -1,0 +1,27 @@
+{
+  "name": "bikin-video-animasi-dengan-ai",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "studio": "remotion studio src/index.tsx",
+    "suara": "node tools/jalankan-suara.mjs",
+    "jeda": "node tools/jeda.mjs",
+    "cek": "node tools/render.mjs cek",
+    "draf": "node tools/render.mjs draf",
+    "final": "node tools/render.mjs final",
+    "layar": "node tools/render.mjs layar",
+    "gambar": "node tools/render.mjs gambar",
+    "periksa": "tsc"
+  },
+  "dependencies": {
+    "@fontsource/lilita-one": "5.2.6",
+    "@remotion/bundler": "4.0.540",
+    "@remotion/cli": "4.0.540",
+    "@remotion/renderer": "4.0.540",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "remotion": "4.0.540",
+    "three": "0.176.0"
+  },
+  "devDependencies": { "@types/react": "19.1.0", "@types/three": "0.176.0", "typescript": "5.8.3" }
+}
